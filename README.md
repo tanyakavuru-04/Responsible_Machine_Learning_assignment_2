@@ -1,6 +1,6 @@
 # Governance Memo - COMPAS Replacement Model
 
-**To:** Court Auditor
+**To:** Court Auditor<br>
 **Subject:** Model Behavior, Limitations, and Monitoring Recommendations
 
 Based on the analysis using SHAP, LIME, and counterfactual explanations, I observed that the model’s predictions are mainly influenced by a small set of features, especially **priors_count**, **age**, and **charge degree**. Individuals with a higher number of prior offenses and younger age are consistently predicted as higher risk. This pattern appeared across both SHAP and LIME, which suggests that the model is relying on logically relevant factors rather than random patterns. It also indicates that the model behavior is somewhat consistent across different explanation techniques.
